@@ -211,5 +211,88 @@
       40
     ]
   ],
-  "score": null
+  "score": {
+    "result": {
+      "nums": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonus": 18,
+      "date": "2026-12-05"
+    },
+    "sets": [
+      {
+        "label": "A",
+        "matches": 1,
+        "rank": 0,
+        "hit": [
+          12
+        ]
+      },
+      {
+        "label": "B",
+        "matches": 1,
+        "rank": 0,
+        "hit": [
+          41
+        ]
+      },
+      {
+        "label": "C",
+        "matches": 0,
+        "rank": 0,
+        "hit": []
+      },
+      {
+        "label": "D",
+        "matches": 0,
+        "rank": 0,
+        "hit": []
+      },
+      {
+        "label": "E",
+        "matches": 1,
+        "rank": 0,
+        "hit": [
+          32
+        ]
+      }
+    ],
+    "rival": [
+      {
+        "matches": 0,
+        "rank": 0
+      },
+      {
+        "matches": 1,
+        "rank": 0
+      },
+      {
+        "matches": 1,
+        "rank": 0
+      },
+      {
+        "matches": 0,
+        "rank": 0
+      },
+      {
+        "matches": 0,
+        "rank": 0
+      }
+    ],
+    "ai_total": 3,
+    "rival_total": 2,
+    "best_rank": 0,
+    "diagnostics": {
+      "recent50": 59.3,
+      "gap": 27.7,
+      "neighbor": 53.4,
+      "all": 53.2,
+      "score": 41.3
+    }
+  }
 }

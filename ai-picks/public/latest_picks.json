@@ -1,13 +1,96 @@
 {
   "schema": "ai365lab.picks/1",
-  "updated_at": "2026-11-30 13:44 KST",
+  "updated_at": "2026-12-06 06:26 KST",
   "title": "이번 주 Ai365Lab AI 실험 번호",
   "badge": "AI 실험 · 재미용 참고 번호",
   "next": {
-    "draw": 1253,
-    "draw_date": "2026-12-05",
+    "draw": 1254,
+    "draw_date": "2026-12-12",
     "version": "v1.1",
     "logic": "4지표 앙상블 + 구조 필터 + 주간 회전",
+    "sets": [
+      {
+        "label": "A",
+        "nums": [
+          7,
+          16,
+          22,
+          34,
+          39,
+          43
+        ],
+        "reason": "최근 50회 자주 나옴 16 / 15회 이상 쉼 39 / 직전 회차 번호·이웃 7·16"
+      },
+      {
+        "label": "B",
+        "nums": [
+          5,
+          15,
+          17,
+          20,
+          27,
+          34
+        ],
+        "reason": "최근 50회 자주 나옴 27 / 15회 이상 쉼 15·17 / 직전 회차 번호·이웃 5·15·17·20"
+      },
+      {
+        "label": "C",
+        "nums": [
+          7,
+          14,
+          19,
+          24,
+          28,
+          30
+        ],
+        "reason": "최근 50회 자주 나옴 28 / 15회 이상 쉼 30 / 직전 회차 번호·이웃 7·19"
+      },
+      {
+        "label": "D",
+        "nums": [
+          6,
+          11,
+          15,
+          28,
+          32,
+          40
+        ],
+        "reason": "최근 50회 자주 나옴 28 / 15회 이상 쉼 15 / 직전 회차 번호·이웃 6·11·15·32·40"
+      },
+      {
+        "label": "E",
+        "nums": [
+          8,
+          14,
+          21,
+          33,
+          36,
+          41
+        ],
+        "reason": "직전 회차 번호·이웃 21·33·41"
+      }
+    ],
+    "generated_at": "2026-12-06 06:26 KST"
+  },
+  "last_result": {
+    "draw": 1253,
+    "win": [
+      6,
+      12,
+      16,
+      20,
+      32,
+      41
+    ],
+    "bonus": 18,
+    "best_set": {
+      "label": "A",
+      "matches": 1,
+      "rank": 0,
+      "hit": [
+        12
+      ]
+    },
     "sets": [
       {
         "label": "A",
@@ -19,7 +102,11 @@
           23,
           37
         ],
-        "reason": "최근 50회 자주 나옴 13 / 15회 이상 쉼 12·17·37 / 직전 회차 번호·이웃 8·23"
+        "matches": 1,
+        "rank": 0,
+        "hit": [
+          12
+        ]
       },
       {
         "label": "B",
@@ -31,7 +118,11 @@
           41,
           44
         ],
-        "reason": "최근 50회 자주 나옴 44 / 15회 이상 쉼 3 / 직전 회차 번호·이웃 8·34·44"
+        "matches": 1,
+        "rank": 0,
+        "hit": [
+          41
+        ]
       },
       {
         "label": "C",
@@ -43,7 +134,9 @@
           34,
           43
         ],
-        "reason": "최근 50회 자주 나옴 31 / 직전 회차 번호·이웃 9·34·43"
+        "matches": 0,
+        "rank": 0,
+        "hit": []
       },
       {
         "label": "D",
@@ -55,7 +148,9 @@
           38,
           40
         ],
-        "reason": "최근 50회 자주 나옴 18·38 / 15회 이상 쉼 17 / 직전 회차 번호·이웃 18·24"
+        "matches": 0,
+        "rank": 0,
+        "hit": []
       },
       {
         "label": "E",
@@ -67,119 +162,25 @@
           37,
           43
         ],
-        "reason": "15회 이상 쉼 37 / 직전 회차 번호·이웃 22·24·32·43"
-      }
-    ],
-    "generated_at": "2026-11-28 22:29 KST"
-  },
-  "last_result": {
-    "draw": 1252,
-    "win": [
-      9,
-      19,
-      23,
-      28,
-      33,
-      44
-    ],
-    "bonus": 43,
-    "best_set": {
-      "label": "E",
-      "matches": 2,
-      "rank": 0,
-      "hit": [
-        19,
-        44
-      ]
-    },
-    "sets": [
-      {
-        "label": "A",
-        "nums": [
-          13,
-          15,
-          18,
-          30,
-          38,
-          44
-        ],
         "matches": 1,
         "rank": 0,
         "hit": [
-          44
-        ]
-      },
-      {
-        "label": "B",
-        "nums": [
-          13,
-          18,
-          20,
-          27,
-          28,
-          31
-        ],
-        "matches": 1,
-        "rank": 0,
-        "hit": [
-          28
-        ]
-      },
-      {
-        "label": "C",
-        "nums": [
-          3,
-          15,
-          17,
-          28,
-          30,
-          31
-        ],
-        "matches": 1,
-        "rank": 0,
-        "hit": [
-          28
-        ]
-      },
-      {
-        "label": "D",
-        "nums": [
-          3,
-          17,
-          19,
-          38,
-          39,
-          42
-        ],
-        "matches": 1,
-        "rank": 0,
-        "hit": [
-          19
-        ]
-      },
-      {
-        "label": "E",
-        "nums": [
-          12,
-          19,
-          20,
-          39,
-          41,
-          44
-        ],
-        "matches": 2,
-        "rank": 0,
-        "hit": [
-          19,
-          44
+          32
         ]
       }
     ],
-    "ai_total_matches": 6,
-    "random_total_matches": 3,
+    "ai_total_matches": 3,
+    "random_total_matches": 2,
     "expected_total_matches": 4.0
   },
   "recent": [
+    {
+      "draw": 1253,
+      "ai_total": 3,
+      "rival_total": 2,
+      "best_matches": 1,
+      "best_rank": 0
+    },
     {
       "draw": 1252,
       "ai_total": 6,
@@ -189,12 +190,12 @@
     }
   ],
   "track_record": {
-    "draws": 1,
-    "ai_mean": 1.2,
-    "random_mean": 0.6,
+    "draws": 2,
+    "ai_mean": 0.9,
+    "random_mean": 0.5,
     "expected_mean": 0.8,
     "hits_3plus": 0,
-    "expected_hits_3plus": 0.12
+    "expected_hits_3plus": 0.24
   },
   "review_state": "관찰 중",
   "disclaimer_short": "당첨 확률을 높이지 않습니다 · 재미용 참고 번호",

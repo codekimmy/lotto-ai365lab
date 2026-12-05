@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30 13:44 KST",
+  "updated_at": "2026-12-06 06:26 KST",
   "active_version": "v1.1",
   "live": {
-    "draws": 1,
-    "tickets": 5,
-    "ai_mean_matches": 1.2,
-    "rival_mean_matches": 0.6,
+    "draws": 2,
+    "tickets": 10,
+    "ai_mean_matches": 0.9,
+    "rival_mean_matches": 0.5,
     "expected_mean_matches": 0.8,
-    "z_vs_expected": 1.14,
+    "z_vs_expected": 0.4,
     "ai_rank_counts": {
       "1": 0,
       "2": 0,
@@ -26,11 +26,11 @@
       "1": 0.0,
       "2": 0.0,
       "3": 0.0,
-      "4": 0.007,
-      "5": 0.112
+      "4": 0.014,
+      "5": 0.224
     },
     "ai_hits_3plus": 0,
-    "expected_hits_3plus": 0.12,
+    "expected_hits_3plus": 0.24,
     "ai_best_rank_ever": 0
   },
   "backtest_summary": {
@@ -75,7 +75,7 @@
   },
   "review": {
     "state": "관찰 중",
-    "detail": "v1.1 실전 0회 / 판단에는 20회 필요"
+    "detail": "v1.1 실전 1회 / 판단에는 20회 필요"
   },
   "review_rule": {
     "window": 20,
@@ -175,6 +175,165 @@
     "5": "1/45"
   },
   "history": [
+    {
+      "draw": 1253,
+      "version": "v1.1",
+      "win": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonus": 18,
+      "sets": [
+        {
+          "label": "A",
+          "nums": [
+            8,
+            12,
+            13,
+            17,
+            23,
+            37
+          ],
+          "matches": 1,
+          "rank": 0,
+          "hit": [
+            12
+          ]
+        },
+        {
+          "label": "B",
+          "nums": [
+            3,
+            8,
+            34,
+            35,
+            41,
+            44
+          ],
+          "matches": 1,
+          "rank": 0,
+          "hit": [
+            41
+          ]
+        },
+        {
+          "label": "C",
+          "nums": [
+            9,
+            21,
+            26,
+            31,
+            34,
+            43
+          ],
+          "matches": 0,
+          "rank": 0,
+          "hit": []
+        },
+        {
+          "label": "D",
+          "nums": [
+            17,
+            18,
+            21,
+            24,
+            38,
+            40
+          ],
+          "matches": 0,
+          "rank": 0,
+          "hit": []
+        },
+        {
+          "label": "E",
+          "nums": [
+            2,
+            22,
+            24,
+            32,
+            37,
+            43
+          ],
+          "matches": 1,
+          "rank": 0,
+          "hit": [
+            32
+          ]
+        }
+      ],
+      "rival": [
+        {
+          "nums": [
+            2,
+            3,
+            13,
+            18,
+            33,
+            38
+          ],
+          "matches": 0
+        },
+        {
+          "nums": [
+            2,
+            3,
+            11,
+            12,
+            18,
+            25
+          ],
+          "matches": 1
+        },
+        {
+          "nums": [
+            1,
+            5,
+            7,
+            28,
+            32,
+            37
+          ],
+          "matches": 1
+        },
+        {
+          "nums": [
+            3,
+            4,
+            18,
+            27,
+            37,
+            38
+          ],
+          "matches": 0
+        },
+        {
+          "nums": [
+            7,
+            10,
+            26,
+            33,
+            39,
+            40
+          ],
+          "matches": 0
+        }
+      ],
+      "ai_total": 3,
+      "rival_total": 2,
+      "expected_total": 4.0,
+      "best_rank": 0,
+      "diagnostics": {
+        "recent50": 59.3,
+        "gap": 27.7,
+        "neighbor": 53.4,
+        "all": 53.2,
+        "score": 41.3
+      }
+    },
     {
       "draw": 1252,
       "version": "v1.0",
@@ -365,11 +524,11 @@
     ],
     "how_to_read": "실제 당첨번호 6개가 각 지표 순위에서 평균 상위 몇 %였는지. 무작위면 약 50%. 낮을수록 그 지표가 당첨번호 쪽을 가리켰다는 뜻",
     "live_avg": {
-      "recent50": 45.8,
-      "gap": 57.4,
-      "neighbor": 41.5,
-      "all": 62.3,
-      "score": 51.9
+      "recent50": 52.5,
+      "gap": 42.5,
+      "neighbor": 47.5,
+      "all": 57.8,
+      "score": 46.6
     },
     "backtest_avg": {
       "recent50": 51.8,
