@@ -1,0 +1,215 @@
+{
+  "draw": 1255,
+  "version": "v1.1",
+  "logic": "4지표 앙상블 + 구조 필터 + 주간 회전",
+  "seed": "sha256('Ai365Lab-v1.1-1255')",
+  "data_through": 1254,
+  "sets": [
+    {
+      "label": "A",
+      "nums": [
+        13,
+        20,
+        23,
+        31,
+        34,
+        41
+      ],
+      "sum": 162,
+      "odd_even": "4:2",
+      "low_high": "2:4",
+      "reason": "최근 50회 자주 나옴 13·31 / 직전 회차 번호·이웃 23·34·41"
+    },
+    {
+      "label": "B",
+      "nums": [
+        1,
+        3,
+        14,
+        22,
+        23,
+        40
+      ],
+      "sum": 103,
+      "odd_even": "3:3",
+      "low_high": "4:2",
+      "reason": "15회 이상 쉼 3 / 직전 회차 번호·이웃 23·40"
+    },
+    {
+      "label": "C",
+      "nums": [
+        4,
+        8,
+        12,
+        25,
+        38,
+        41
+      ],
+      "sum": 128,
+      "odd_even": "2:4",
+      "low_high": "3:3",
+      "reason": "최근 50회 자주 나옴 38 / 직전 회차 번호·이웃 25·38·41"
+    },
+    {
+      "label": "D",
+      "nums": [
+        4,
+        9,
+        18,
+        35,
+        37,
+        45
+      ],
+      "sum": 148,
+      "odd_even": "4:2",
+      "low_high": "3:3",
+      "reason": "최근 50회 자주 나옴 18 / 15회 이상 쉼 37 / 직전 회차 번호·이웃 35·37"
+    },
+    {
+      "label": "E",
+      "nums": [
+        1,
+        13,
+        19,
+        26,
+        29,
+        42
+      ],
+      "sum": 130,
+      "odd_even": "4:2",
+      "low_high": "3:3",
+      "reason": "최근 50회 자주 나옴 13·42 / 직전 회차 번호·이웃 42"
+    }
+  ],
+  "top10_numbers": [
+    {
+      "n": 38,
+      "recent50": 11,
+      "all": 175,
+      "gap": 6,
+      "neighbor": true,
+      "score": 1.032
+    },
+    {
+      "n": 37,
+      "recent50": 4,
+      "all": 174,
+      "gap": 17,
+      "neighbor": true,
+      "score": 1.007
+    },
+    {
+      "n": 42,
+      "recent50": 10,
+      "all": 161,
+      "gap": 6,
+      "neighbor": true,
+      "score": 0.87
+    },
+    {
+      "n": 3,
+      "recent50": 4,
+      "all": 172,
+      "gap": 24,
+      "neighbor": false,
+      "score": 0.559
+    },
+    {
+      "n": 25,
+      "recent50": 7,
+      "all": 155,
+      "gap": 5,
+      "neighbor": true,
+      "score": 0.502
+    },
+    {
+      "n": 44,
+      "recent50": 8,
+      "all": 167,
+      "gap": 2,
+      "neighbor": true,
+      "score": 0.48
+    },
+    {
+      "n": 23,
+      "recent50": 8,
+      "all": 152,
+      "gap": 2,
+      "neighbor": true,
+      "score": 0.407
+    },
+    {
+      "n": 13,
+      "recent50": 10,
+      "all": 184,
+      "gap": 10,
+      "neighbor": false,
+      "score": 0.369
+    },
+    {
+      "n": 35,
+      "recent50": 5,
+      "all": 164,
+      "gap": 5,
+      "neighbor": true,
+      "score": 0.357
+    },
+    {
+      "n": 31,
+      "recent50": 9,
+      "all": 171,
+      "gap": 12,
+      "neighbor": false,
+      "score": 0.329
+    }
+  ],
+  "sum_band": [
+    98,
+    177
+  ],
+  "draw_date": "2026-12-19",
+  "generated_at": "2026-12-13 14:20 KST",
+  "random_rival": [
+    [
+      7,
+      8,
+      31,
+      38,
+      40,
+      41
+    ],
+    [
+      4,
+      10,
+      13,
+      14,
+      16,
+      31
+    ],
+    [
+      8,
+      14,
+      21,
+      28,
+      33,
+      39
+    ],
+    [
+      5,
+      9,
+      13,
+      16,
+      32,
+      44
+    ],
+    [
+      8,
+      22,
+      23,
+      31,
+      32,
+      42
+    ]
+  ],
+  "score": null
+}

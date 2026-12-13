@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-07 13:50 KST",
+  "updated_at": "2026-12-13 14:20 KST",
   "active_version": "v1.1",
   "live": {
-    "draws": 2,
-    "tickets": 10,
-    "ai_mean_matches": 0.9,
-    "rival_mean_matches": 0.5,
+    "draws": 3,
+    "tickets": 15,
+    "ai_mean_matches": 1.0,
+    "rival_mean_matches": 0.533,
     "expected_mean_matches": 0.8,
-    "z_vs_expected": 0.4,
+    "z_vs_expected": 0.99,
     "ai_rank_counts": {
       "1": 0,
       "2": 0,
       "3": 0,
       "4": 0,
-      "5": 0
+      "5": 1
     },
     "rival_rank_counts": {
       "1": 0,
@@ -26,12 +26,12 @@
       "1": 0.0,
       "2": 0.0,
       "3": 0.0,
-      "4": 0.014,
-      "5": 0.224
+      "4": 0.02,
+      "5": 0.337
     },
-    "ai_hits_3plus": 0,
-    "expected_hits_3plus": 0.24,
-    "ai_best_rank_ever": 0
+    "ai_hits_3plus": 1,
+    "expected_hits_3plus": 0.36,
+    "ai_best_rank_ever": 5
   },
   "backtest_summary": {
     "draws": 100,
@@ -75,7 +75,7 @@
   },
   "review": {
     "state": "관찰 중",
-    "detail": "v1.1 실전 1회 / 판단에는 20회 필요"
+    "detail": "v1.1 실전 2회 / 판단에는 20회 필요"
   },
   "review_rule": {
     "window": 20,
@@ -175,6 +175,168 @@
     "5": "1/45"
   },
   "history": [
+    {
+      "draw": 1254,
+      "version": "v1.1",
+      "win": [
+        24,
+        33,
+        36,
+        39,
+        41,
+        43
+      ],
+      "bonus": 23,
+      "sets": [
+        {
+          "label": "A",
+          "nums": [
+            7,
+            16,
+            22,
+            34,
+            39,
+            43
+          ],
+          "matches": 2,
+          "rank": 0,
+          "hit": [
+            39,
+            43
+          ]
+        },
+        {
+          "label": "B",
+          "nums": [
+            5,
+            15,
+            17,
+            20,
+            27,
+            34
+          ],
+          "matches": 0,
+          "rank": 0,
+          "hit": []
+        },
+        {
+          "label": "C",
+          "nums": [
+            7,
+            14,
+            19,
+            24,
+            28,
+            30
+          ],
+          "matches": 1,
+          "rank": 0,
+          "hit": [
+            24
+          ]
+        },
+        {
+          "label": "D",
+          "nums": [
+            6,
+            11,
+            15,
+            28,
+            32,
+            40
+          ],
+          "matches": 0,
+          "rank": 0,
+          "hit": []
+        },
+        {
+          "label": "E",
+          "nums": [
+            8,
+            14,
+            21,
+            33,
+            36,
+            41
+          ],
+          "matches": 3,
+          "rank": 5,
+          "hit": [
+            33,
+            36,
+            41
+          ]
+        }
+      ],
+      "rival": [
+        {
+          "nums": [
+            2,
+            8,
+            16,
+            39,
+            40,
+            43
+          ],
+          "matches": 2
+        },
+        {
+          "nums": [
+            4,
+            11,
+            17,
+            22,
+            29,
+            45
+          ],
+          "matches": 0
+        },
+        {
+          "nums": [
+            15,
+            22,
+            27,
+            28,
+            30,
+            35
+          ],
+          "matches": 0
+        },
+        {
+          "nums": [
+            7,
+            10,
+            15,
+            28,
+            29,
+            40
+          ],
+          "matches": 0
+        },
+        {
+          "nums": [
+            2,
+            3,
+            11,
+            17,
+            20,
+            39
+          ],
+          "matches": 1
+        }
+      ],
+      "ai_total": 6,
+      "rival_total": 3,
+      "expected_total": 4.0,
+      "best_rank": 5,
+      "diagnostics": {
+        "recent50": 64.2,
+        "gap": 45.6,
+        "neighbor": 53.4,
+        "all": 53.8,
+        "score": 51.9
+      }
+    },
     {
       "draw": 1253,
       "version": "v1.1",
@@ -524,11 +686,11 @@
     ],
     "how_to_read": "실제 당첨번호 6개가 각 지표 순위에서 평균 상위 몇 %였는지. 무작위면 약 50%. 낮을수록 그 지표가 당첨번호 쪽을 가리켰다는 뜻",
     "live_avg": {
-      "recent50": 52.5,
-      "gap": 42.5,
-      "neighbor": 47.5,
-      "all": 57.8,
-      "score": 46.6
+      "recent50": 56.4,
+      "gap": 43.6,
+      "neighbor": 49.4,
+      "all": 56.4,
+      "score": 48.4
     },
     "backtest_avg": {
       "recent50": 51.8,
